@@ -1,6 +1,11 @@
 {
   "version": 1,
   "scope": "d68c5e911de8182c11eca1ce7a2a4f6728f51158b492a67e92dbe5d02e42bc9c",
-  "lastSeenId": "2128637452663542132",
-  "pending": []
+  "lastSeenId": "2128882087918747853",
+  "pending": [
+    {
+      "id": "2128861716326777111",
+      "url": "https://x.com/IndieGamesLib/status/2128861716326777111"
+    }
+  ]
 }
