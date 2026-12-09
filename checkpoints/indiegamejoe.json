@@ -1,6 +1,15 @@
 {
   "version": 1,
   "scope": "d03cc36ce6e6a35fc24f75c13639333cd81b9aa6851dc769f43f55d45c02c5c8",
-  "lastSeenId": "2130246562911592591",
-  "pending": []
+  "lastSeenId": "2130462691848601799",
+  "pending": [
+    {
+      "id": "2130438848895414722",
+      "url": "https://x.com/IndieGameJoe/status/2130438848895414722"
+    },
+    {
+      "id": "2130462273239945662",
+      "url": "https://x.com/IndieGameJoe/status/2130462273239945662"
+    }
+  ]
 }
